@@ -1,0 +1,66 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Poppins", "sans-serif";
+  --breakpoint-3xl: 1920px;
+  --color-primary: #6366f1;
+  --color-secondary: #06b6d4;
+  --color-bg-primary: #f8fafc;
+  --color-card-bg: #ffffff;
+  --color-text-main: #64748b;
+  --color-text-bold: #000000;
+  --color-text-muted: #94a3b8;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-display);
+    color: var(--color-text-main);
+  }
+
+  body {
+    background-color: var(--color-bg-primary);
+    color: var(--color-text-main);
+    overflow-x: hidden;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  h5,
+  h6 {
+    @apply text-text-main font-medium;
+  }
+
+  b,
+  strong,
+  .font-bold {
+    @apply text-text-bold font-bold;
+  }
+}
+
+.input-box {
+  @apply w-full flex justify-between gap-3 text-sm text-black bg-slate-100 rounded px-4 py-3 mb-4 mt-3 border border-slate-200 outline-none;
+}
+
+.btn-primary {
+  @apply w-full text-sm font-semibold text-white bg-primary shadow-lg shadow-primary/20 p-2.5 rounded-xl my-1 hover:bg-primary/90 transition-all active:scale-[0.98];
+}
+
+.card {
+  @apply bg-card-bg p-6 rounded-2xl shadow-sm shadow-slate-200 border border-slate-200;
+}
+
+.card-btn {
+  @apply flex items-center gap-3 text-[12px] font-medium text-text-main hover:bg-slate-50 px-4 py-1.5 rounded-lg border border-slate-200 transition-colors cursor-pointer;
+}
+
+.add-btn {
+  @apply flex items-center gap-1.5 text-xs md:text-sm font-medium text-text-main whitespace-nowrap bg-white border border-slate-200 rounded-lg px-4 py-2 hover:bg-slate-50 transition-all cursor-pointer
+}
+
+.add-btn-fill {
+  @apply text-white bg-primary
+}
